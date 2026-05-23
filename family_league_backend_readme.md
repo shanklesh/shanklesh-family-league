@@ -1,4 +1,7 @@
 # Family League Backend System
+./mvnw spring-boot:run
+
+test on browser: http://localhost:8080
 
 ## Business Requirements & Technical Design
 

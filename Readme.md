@@ -1,7 +1,10 @@
+# Git hub repo: https://github.com/shanklesh/shanklesh-family-league.git
+
 # Family League Backend System
+
 ./mvnw spring-boot:run
 
-test on browser: http://localhost:8080
+# swagger: http://localhost:8080/swagger-ui.html
 
 ## Business Requirements & Technical Design
 
